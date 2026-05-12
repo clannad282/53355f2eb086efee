@@ -1,0 +1,9 @@
+Video URL:
+https://clannad282.github.io/player/?list=https://raw.githubusercontent.com/clannad282/53355f2eb086efee/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://clannad282.github.io/player/?list=https://raw.githubusercontent.com/clannad282/53355f2eb086efee/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Full Subtitles [UDF]): https://user-images.dizzyhost.tech/subtitles/a4aa537fd86d1c58e9d7b8dabdcf061b.ass
+  - eng (Signs/Songs [UDF]): https://user-images.dizzyhost.tech/subtitles/ae9751246c0734be817bd6b1dcb1193f.ass
